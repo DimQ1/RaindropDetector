@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "RaindropDetector": {
+      "commandName": "Project",
+      "commandLineArgs": "e:\\Learning\\AI\\Raindrops\\RainDrop_Valid\\"
+    }
+  }
+}
